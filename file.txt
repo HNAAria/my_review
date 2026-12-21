@@ -1,2 +1,3 @@
 Github test
 sm login add
+sm logout add
